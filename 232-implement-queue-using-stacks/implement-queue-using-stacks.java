@@ -10,6 +10,7 @@ class MyQueue {
     public void push(int x) {
         stack1.push(x);
     }
+
     private void transfer() {
         if (stack2.isEmpty()) {
             while (!stack1.isEmpty()) {
@@ -24,6 +25,7 @@ class MyQueue {
     public int peek() {
         transfer();
         return stack2.peek();
+        
     }
     public boolean empty() {
         return stack1.isEmpty() && stack2.isEmpty();
